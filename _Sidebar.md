@@ -3,7 +3,7 @@
     * [SAM BAM File Format](https://github.com/porkbaby/NGS/wiki/SAM-BAM-File-Format)
 
 * worker1
-    * [Code Trace For the Logout File Worker1]https://github.com/porkbaby/NGS/wiki/Code-trace-for-the-logout-file-worker1)
+    * [Code Trace For the Logout File Worker1](https://github.com/porkbaby/NGS/wiki/Code-trace-for-the-logout-file-worker1)
     * [Code Trace For SMEM Pass Rule](https://github.com/porkbaby/NGS/wiki/Code-Trace-For-SMEM-pass-rule)
     * [Detail Algorithm of smem_collect_intv](https://github.com/porkbaby/NGS/wiki/detail-algorithm-of-smem_collect_intv)
     * [BWT Algorithm](https://github.com/geniusphil/bwa_fpga/wiki/BWT-algorithm)
